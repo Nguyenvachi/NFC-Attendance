@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1053791627398",
+    "project_id": "attendanceapp-thanh",
+    "storage_bucket": "attendanceapp-thanh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053791627398:android:18cf7f6f4e8214f35f0907",
+        "android_client_info": {
+          "package_name": "com.nguyenchithanh.nguyen_chi_thanh_attendance_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpwO9QUizYykLiycY1jMqOkBkZZefrWxI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

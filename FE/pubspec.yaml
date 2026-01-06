@@ -1,0 +1,45 @@
+name: nguyen_chi_thanh_attendance_app
+description: "App diem danh"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.4.0
+  shared_preferences: ^2.2.0
+  mobile_scanner: ^5.0.0
+  qr_flutter: ^4.1.0
+  cupertino_icons: ^1.0.8
+  geolocator: ^10.0.0
+  intl: ^0.18.0
+  pinput: ^5.0.0
+  provider: ^6.1.1
+  google_sign_in: ^6.2.1
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.16.0
+
+  # === THÊM MỚI CHO KIOSK NFC ===
+  # Đã nâng cấp lên bản mới nhất để fix lỗi Kotlin compile
+  nfc_manager: ^4.1.1
+  local_auth: ^2.1.6
+  # Nâng cấp nhẹ để tương thích tốt hơn với Android mới
+  wakelock_plus: ^1.2.0
+
+  # === THÊM MỚI: Ảnh xác thực chấm công (chạy ngầm) ===
+  camera: ^0.11.0+2
+  permission_handler: ^11.3.1
+  path_provider: ^2.1.3
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
